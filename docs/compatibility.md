@@ -9,6 +9,8 @@
 | Chakra UI   | 3.38                      | Built with it                                                 |
 | React       | 19.3                      | Built with it                                                 |
 
+[versioning.md](versioning.md) says how long a major version stays supported.
+
 Run the end-to-end tests against another version with:
 
 ```bash

@@ -1,0 +1,14 @@
+{
+    "name": "chakra3",
+    "private": true,
+    "description": "Chakra UI 3",
+    "license": "MIT",
+    "type": "module",
+    "dependencies": {
+        "@chakra-ui/react": "^3.38.0",
+        "@emotion/react": "^11.14.0",
+        "lucide-react": "^1.96.0",
+        "react": "catalog:",
+        "react-dom": "catalog:"
+    }
+}

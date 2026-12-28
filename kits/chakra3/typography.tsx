@@ -1,5 +1,5 @@
 import { Code, Heading as ChakraHeading, Link as ChakraLink, Text as ChakraText } from "@chakra-ui/react";
-import type { CodeBlockProps, HeadingProps, LinkProps, TextProps } from "../ui-contract";
+import type { CodeBlockProps, HeadingProps, LinkProps, TextProps } from "../../src/login/ui-contract";
 
 /** The page is a small card: its title is as large as the name of the realm above it. */
 const headingSizes = { 1: "2xl", 2: "xl", 3: "lg" } as const;

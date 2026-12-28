@@ -1,5 +1,5 @@
 import { Alert as ChakraAlert, Center, Spinner as ChakraSpinner } from "@chakra-ui/react";
-import type { AlertProps, SpinnerProps } from "../ui-contract";
+import type { AlertProps, SpinnerProps } from "../../src/login/ui-contract";
 
 export function Alert(props: AlertProps) {
     const { id, tone, title, children } = props;

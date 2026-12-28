@@ -4,7 +4,7 @@
  */
 import { createSystem, defaultConfig, defaultSystem, defineConfig } from "@chakra-ui/react";
 import type { SystemContext } from "@chakra-ui/react";
-import type { ThemeSettings } from "../ui-contract";
+import type { ThemeSettings } from "../../src/login/ui-contract";
 
 type Rgb = readonly [red: number, green: number, blue: number];
 
