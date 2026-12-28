@@ -1,6 +1,6 @@
 import { Button as ChakraButton, chakra, Menu, Portal } from "@chakra-ui/react";
 import type { MouseEvent } from "react";
-import type { LocaleMenuProps } from "../ui-contract";
+import type { LocaleMenuProps } from "../../src/login/ui-contract";
 import { Icon } from "./Icon";
 
 /**

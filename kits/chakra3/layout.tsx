@@ -1,5 +1,5 @@
 import { Card as ChakraCard, HStack, Separator, Stack as ChakraStack, Text } from "@chakra-ui/react";
-import type { CardProps, DividerProps, Gap, StackProps } from "../ui-contract";
+import type { CardProps, DividerProps, Gap, StackProps } from "../../src/login/ui-contract";
 
 export function Card(props: CardProps) {
     const { children, footer } = props;

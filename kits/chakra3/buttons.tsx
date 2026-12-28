@@ -1,5 +1,10 @@
 import { Button as ChakraButton, IconButton as ChakraIconButton, Span } from "@chakra-ui/react";
-import type { ButtonProps, ChoiceButtonProps, IconButtonProps, LinkButtonProps } from "../ui-contract";
+import type {
+    ButtonProps,
+    ChoiceButtonProps,
+    IconButtonProps,
+    LinkButtonProps
+} from "../../src/login/ui-contract";
 import { Icon } from "./Icon";
 
 const variants = {

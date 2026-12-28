@@ -5,6 +5,9 @@
     "description": "Keycloak login theme built with Chakra UI and Keycloakify",
     "license": "MIT",
     "type": "module",
+    "imports": {
+        "#ui": "./kits/chakra3/index.ts"
+    },
     "scripts": {
         "dev": "vite",
         "build": "tsc && vite build",
@@ -22,12 +25,9 @@
         "screenshots": "node scripts/screenshots.mjs"
     },
     "dependencies": {
-        "@chakra-ui/react": "^3.38.0",
-        "@emotion/react": "^11.14.0",
         "keycloakify": "^11.16.8",
-        "lucide-react": "^1.96.0",
-        "react": "^19.3.1",
-        "react-dom": "^19.3.1",
+        "react": "catalog:",
+        "react-dom": "catalog:",
         "simple-icons": "^16.42.0"
     },
     "devDependencies": {

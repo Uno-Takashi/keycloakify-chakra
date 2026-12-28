@@ -19,7 +19,7 @@ import type {
     SelectProps,
     TextareaProps,
     TextInputProps
-} from "../ui-contract";
+} from "../../src/login/ui-contract";
 import { Icon } from "./Icon";
 
 /** `red.fg`, not Chakra UI's `fg.error`, which has too little contrast in the light scheme (3.8:1). */

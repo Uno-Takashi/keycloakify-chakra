@@ -1,6 +1,6 @@
 import { ChakraProvider, LocaleProvider } from "@chakra-ui/react";
 import { useLayoutEffect } from "react";
-import type { ThemeRootProps } from "../ui-contract";
+import type { ThemeRootProps } from "../../src/login/ui-contract";
 import { getThemeSystem } from "./theme";
 
 /**
