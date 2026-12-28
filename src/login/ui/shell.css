@@ -1,0 +1,68 @@
+/*
+ * Layout of the page around the card. Colours, fonts and radii come from Chakra UI's tokens,
+ * set on the elements in PageShell.tsx. Chakra UI's own styles live in cascade layers, so
+ * the rules here win over its reset without any trick.
+ */
+.kc-shell {
+    display: flex;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+.kc-shell__main {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.kc-shell__toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px;
+    min-height: 40px;
+    padding: 12px 16px 0;
+}
+
+.kc-shell__content {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 472px;
+    margin: auto;
+    padding: 24px 16px 64px;
+}
+
+.kc-shell__brand {
+    margin-bottom: 24px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* Chakra UI's reset makes pictures blocks; the logo stays in the middle of its line. */
+.kc-shell__brand img {
+    display: inline-block;
+    max-width: 100%;
+    max-height: 64px;
+    vertical-align: middle;
+}
+
+.kc-shell__side {
+    display: none;
+    flex: 1 1 0;
+    background-position: center;
+    background-size: cover;
+}
+
+@media (min-width: 992px) {
+    .kc-shell[data-layout="split"] .kc-shell__side {
+        display: block;
+    }
+}
+
+@media print {
+    .kc-shell__toolbar,
+    .kc-shell__side {
+        display: none;
+    }
+}
