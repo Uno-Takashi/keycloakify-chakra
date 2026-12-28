@@ -24,12 +24,13 @@ loaded. Works in Chrome, Firefox and Safari.
 
 ## Use it
 
-1. Download the jar for your Keycloak from the [latest release](https://github.com/Uno-Takashi/keycloakify-chakra/releases/latest):
+1. Download the jar for your version of Keycloak from the
+   [latest release](https://github.com/Uno-Takashi/keycloakify-chakra/releases/latest):
 
-    | Keycloak | File                                                                                                                                                                    |
-    | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-    | 26       | [keycloakify-chakra-for-keycloak-26.jar](https://github.com/Uno-Takashi/keycloakify-chakra/releases/latest/download/keycloakify-chakra-for-keycloak-26.jar)             |
-    | 22 to 25 | [keycloakify-chakra-for-keycloak-22-to-25.jar](https://github.com/Uno-Takashi/keycloakify-chakra/releases/latest/download/keycloakify-chakra-for-keycloak-22-to-25.jar) |
+    | Chakra UI | Keycloak | File                                                                                                                                                                      |
+    | --------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | 3         | 26       | [keycloakify-chakra3-for-keycloak-26.jar](https://github.com/Uno-Takashi/keycloakify-chakra/releases/latest/download/keycloakify-chakra3-for-keycloak-26.jar)             |
+    | 3         | 22 to 25 | [keycloakify-chakra3-for-keycloak-22-to-25.jar](https://github.com/Uno-Takashi/keycloakify-chakra/releases/latest/download/keycloakify-chakra3-for-keycloak-22-to-25.jar) |
 
 2. Copy it into `/opt/keycloak/providers/` and restart Keycloak.
 3. In the admin console: _Realm settings → Themes → Login theme → `chakra`_.
